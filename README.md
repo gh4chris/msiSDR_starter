@@ -135,3 +135,6 @@ The hardware is compatible with software designed for SDRplay-compatible receive
 
 ![Desktop](https://raw.githubusercontent.com/gh4chris/msiSDR_starter/master/images/2021-11-20_20h45_29.jpg).
 ![Setup](https://raw.githubusercontent.com/gh4chris/msiSDR_starter/master/images/usage.png).
+
+![Profile views](https://hits.sh/github.com/gh4chris.svg?style=flat-square&label=Profile%20Views&color=green)   
+![Profile views](https://hits.sh/github.com/gh4chris.svg?style=plastic&view=today-total)
